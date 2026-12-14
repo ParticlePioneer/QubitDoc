@@ -1,0 +1,55 @@
+ref_id,citation,url,ref_type
+R001,"Klimov et al., Fluctuations of Energy-Relaxation Times in Superconducting Qubits, Phys. Rev. Lett. 121, 090502 (2018), arXiv:1809.01043",https://arxiv.org/abs/1809.01043,paper
+R002,"Muller, Cole, Lisenfeld, Towards understanding two-level-systems in amorphous solids: insights from quantum circuits, arXiv:1705.01108",https://arxiv.org/abs/1705.01108,paper
+R003,"Li et al., Systematic Characterization of Transmon Qubit Stability with Thermal Cycling, arXiv:2602.07522 (2026)",https://arxiv.org/abs/2602.07522,paper
+R004,"Shalibo et al., Lifetime and Coherence of Two-Level Defects in a Josephson Junction, Phys. Rev. Lett. (2010), arXiv:1007.2577",https://arxiv.org/abs/1007.2577,paper
+R005,"Phonon engineering of atomic-scale defects in superconducting quantum circuits, arXiv:2310.03929",https://arxiv.org/abs/2310.03929,paper
+R006,"Vepsalainen et al., Impact of ionizing radiation on superconducting qubit coherence, Nature (2020), arXiv:2001.09190",https://arxiv.org/abs/2001.09190,paper
+R007,"Resolving catastrophic error bursts from cosmic rays in large arrays of superconducting qubits, Nature Physics (2021), arXiv:2104.05219",https://arxiv.org/abs/2104.05219,paper
+R008,"Barends et al., Minimizing quasiparticle generation from stray infrared light in superconducting quantum circuits, Appl. Phys. Lett. 99 (2011), arXiv:1105.4642",https://arxiv.org/abs/1105.4642,paper
+R009,"Materials loss measurements using superconducting microwave resonators (review), arXiv:2006.04718",https://arxiv.org/abs/2006.04718,paper
+R010,"Suppression of Quasiparticle Poisoning to 1e-11 Levels in Superconducting Qubits via Infrared Shielding, arXiv:2606.07339 (2026)",https://arxiv.org/abs/2606.07339,paper
+R011,"Jin et al., Thermal and Residual Excited-State Population in a 3D Transmon Qubit, Phys. Rev. Lett. 114, 240501 (2015)",https://doi.org/10.1103/PhysRevLett.114.240501,paper
+R012,"Wang et al., Cavity Attenuators for Superconducting Qubits, Phys. Rev. Applied 11, 014031 (2019), arXiv:1807.04849",https://doi.org/10.1103/PhysRevApplied.11.014031,paper
+R013,"Kelly et al., Physical qubit calibration on a directed acyclic graph, arXiv:1803.03226 (2018)",https://arxiv.org/abs/1803.03226,paper
+R014,"Supplementary information for 'Quantum supremacy using a programmable superconducting processor', arXiv:1910.11333",https://arxiv.org/abs/1910.11333,paper
+R015,"Proctor et al., Detecting and tracking drift in quantum information processors, Nature Communications 11, 5396 (2020)",https://doi.org/10.1038/s41467-020-19074-4,paper
+R016,"Hertzberg et al., Laser-annealing Josephson junctions for yielding scaled-up superconducting quantum processors, npj Quantum Information 7 (2021), arXiv:2009.00781",https://doi.org/10.1038/s41534-021-00464-5,paper
+R017,"Murali et al., Noise-Adaptive Compiler Mappings for Noisy Intermediate-Scale Quantum Computers, ASPLOS 2019, arXiv:1901.11054",https://arxiv.org/abs/1901.11054,paper
+R018,"Hutchings et al., Tunable Superconducting Qubits with Flux-Independent Coherence, Phys. Rev. Applied 8, 044003 (2017), arXiv:1702.02253",https://arxiv.org/abs/1702.02253,paper
+R019,"Characterizing and optimizing qubit coherence based on SQUID geometry, arXiv:2002.09372 (2020)",https://arxiv.org/abs/2002.09372,paper
+R020,"Characterizing Physical Error Contributions of Quantum Gates, arXiv:2305.08916",https://arxiv.org/abs/2305.08916,paper
+R021,"Bafia et al., Quantifying trapped magnetic vortex losses in niobium resonators at mK temperatures, Appl. Phys. Lett. 127, 152601 (2025), arXiv:2503.14616",https://arxiv.org/abs/2503.14616,paper
+R022,"Kapur et al., Elimination of Flux Trapping in Superconducting Circuits in Ambient Magnetic Fields, arXiv:2606.27415 (2026)",https://arxiv.org/abs/2606.27415,paper
+R023,"Measurement-induced state transitions in dispersive qubit readout schemes, arXiv:2402.07360",https://arxiv.org/abs/2402.07360,paper
+R024,"Dynamics of Transmon Ionization, arXiv:2203.11235",https://arxiv.org/abs/2203.11235,paper
+R025,"Quantum crosstalk analysis for simultaneous gate operations on superconducting qubits, PRX Quantum 3, 020301 (2022), arXiv:2110.12570",https://doi.org/10.1103/PRXQuantum.3.020301,paper
+R026,"Crosstalk Dispersion and Spatial Scaling in Superconducting Qubit Arrays, arXiv:2512.18148",https://arxiv.org/abs/2512.18148,paper
+R027,"Mechanically Induced Correlated Errors on Superconducting Qubits with Relaxation Times Exceeding 0.4 Milliseconds, arXiv:2305.02591",https://arxiv.org/abs/2305.02591,paper
+R028,"Vibration-induced electrical noise in a cryogen-free dilution refrigerator: characterization, mitigation, and impact on qubit coherence, Rev. Sci. Instrum. 87, 073905 (2016), arXiv:1603.03146",https://arxiv.org/abs/1603.03146,paper
+R029,"Vibration isolation in a dilution refrigerator at ultra-low temperatures (Maybell Quantum Industries), APS March Meeting 2023 abstract",https://meetings-archive.aps.org/mar/2023/q45/12,paper
+R030,"Clearing capillary blockage in the dilution refrigerator (laboratory note, TRIUMF)",https://cmms.triumf.ca/~hitti/Cryostats%20and%20Thermometry/Cryostats/M15DR/Clearing%20capillary%20blockage%20in%20the%20dilution%20refrigerator.htm,manual
+R031,"J. Yang, ADMX Dilution Refrigerator, ADMX collaboration meeting slides, 16 Nov 2020 (Fermilab Indico)",https://indico.fnal.gov/event/46436/contributions/202415/attachments/137417/171288/20201116_DilFridge_JiheeYang.pdf,history
+R032,"Operation of a 3He/4He dilution refrigerator (thesis chapter), arXiv:cond-mat/0209509",https://arxiv.org/abs/cond-mat/0209509,paper
+R033,"US patent 10,378,803, Systems and methods for electrostatic trapping of contaminants in cryogenic refrigeration systems",https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10378803,vendor_doc
+R034,"USPTO publication 12673274, Systems and methods for cryogenic refrigeration",https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12673274,vendor_doc
+R035,"Fridge Manual 200310 (Royal Holloway), dilution refrigerator operation",https://pure.royalholloway.ac.uk/files/42783598/Fridge_Manual_200310.pdf,manual
+R036,"Insertable system for fast turnaround time microwave experiments in a dilution refrigerator, arXiv:1209.1039",https://arxiv.org/abs/1209.1039,paper
+R037,"Assessing the Influence of Broadband Instrumentation Noise on Parametrically Modulated Superconducting Qubits, arXiv:1908.11370",https://arxiv.org/abs/1908.11370,paper
+R038,"Suppressing Coherent Two-Qubit Errors via Dynamical Decoupling, arXiv:2104.02669",https://arxiv.org/abs/2104.02669,paper
+R039,"Microwave Output Stabilization of a Qubit Controller via Device-Level Temperature Control, arXiv:2511.04397",https://arxiv.org/abs/2511.04397,paper
+R040,"Telegraph flux noise induced beating Ramsey fringe in transmon qubits, arXiv:2502.05499",https://arxiv.org/abs/2502.05499,paper
+R041,"Flux control of superconducting qubits at dynamical sweet spots, arXiv:1912.09416",https://arxiv.org/abs/1912.09416,paper
+R042,IBM Quantum documentation: Get QPU information,https://quantum.cloud.ibm.com/docs/guides/get-qpu-information,vendor_doc
+R043,"Krinner et al., Engineering cryogenic setups for 100-qubit scale superconducting circuit systems, EPJ Quantum Technology (2019), arXiv:1806.07862",https://arxiv.org/abs/1806.07862,paper
+R045,"The Flux Qubit Revisited to Enhance Coherence and Reproducibility, Nature Communications (2016), arXiv:1508.06299",https://arxiv.org/abs/1508.06299,paper
+R046,"Thermalization of a flexible microwave stripline measured by a superconducting qubit, arXiv:2410.01053",https://arxiv.org/abs/2410.01053,paper
+R047,"Measurement of small photon numbers in circuit QED resonators, arXiv:2310.16312",https://arxiv.org/abs/2310.16312,paper
+R048,"EP0047324B1, Leakage detection method using helium (patent)",https://patents.google.com/patent/EP0047324B1/enExample,vendor_doc
+R049,"USPTO publication 6286362, Dual mode leak detector",https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6286362,vendor_doc
+R050,"Universal Vacuum Technologies, Vacuum leaks (troubleshooting note)",https://universalvacuumtech.com/vacuum-leaks/,vendor_doc
+R051,"Serniak et al., Hot non-equilibrium quasiparticles in transmon qubits, Phys. Rev. Lett. 121, 157701 (2018), arXiv:1803.00476",https://arxiv.org/abs/1803.00476,paper
+R052,"Assessing the Sensitivity of Niobium- and Tantalum-Based Superconducting Qubits to Infrared Radiation, arXiv:2602.05806",https://arxiv.org/abs/2602.05806,paper
+R053,"Recovery dynamics of a gap-engineered transmon after a quasiparticle burst, arXiv:2505.08104",https://arxiv.org/abs/2505.08104,paper
+R054,"Absence of Charge Offset Drift in a Transmon Qubit, arXiv:2603.12367",https://arxiv.org/abs/2603.12367,paper
+R044,"Expert-rating rubric of this project (kb/RUBRIC.md): ordinal levels for cost, downtime, risk, production impact, link strength and severity; z-score symptom thresholds. Not a literature source.",,synthetic_assumption

@@ -1,0 +1,21 @@
+cause_id,name,description,category,ref_ids
+C001,Two-level-system defects in amorphous oxide near the qubit frequency,Defects in the amorphous oxide layers around the circuit couple resonantly to the qubit and drain its energy.,material_defect,R002;R001
+C002,Spectral diffusion of the TLS environment,"The TLS defect landscape changes over time, so the T1 versus frequency pattern moves.",environmental_drift,R001;R003
+C003,Time drift of control and qubit parameters,Optimal control parameters drift in time and must be re-calibrated.,environmental_drift,R013;R015
+C004,Cosmic-ray particles and their secondaries,High-energy muons and secondary rays strike or scatter into the chip substrate.,material_defect,R007
+C005,Environmental radioactivity,"Gamma rays from trace radioactive impurities in the surroundings, fridge or chip package ionize the substrate.",material_defect,R007;R006
+C006,Stray infrared radiation reaching the sample,Infrared light from warmer stages enters the sample mount through lid joints and connectors.,cryogenic_thermal,R008
+C007,Inadequate thermal anchoring,"Shields, attenuators or wiring are not well thermalized to their plate, so they run warm and radiate or inject noise.",cryogenic_thermal,R010;R012
+C008,Noise on the readout input and output lines,Thermal noise reaches the readout resonator through its input and output ports (suspected origin of residual photons).,wiring_hardware,R012
+C009,Magnetic dipoles of TLSs and surface spins near the SQUID loop,Fluctuating magnetic dipoles near the SQUID loop produce 1/f flux noise.,material_defect,R020
+C010,Ambient magnetic field during cooldown,Cooling the films through the superconducting transition in a nonzero magnetic field traps vortices.,environmental_drift,R021;R022
+C011,Fabrication scatter of qubit frequencies,Scatter in junction critical current sets qubit frequencies away from design values.,material_defect,R016
+C012,Residual parasitic inter-qubit coupling,Uncontrolled coupling between target and spectator qubits remains when gates are switched off.,wiring_hardware,R026;R025
+C013,Excess readout drive photon number,Readout drive amplitude is set above the photon-number threshold for state transitions.,operational,R023;R024
+C014,Pulse-tube cooler mechanical vibration,The cooler's periodic gas motion shakes the cold plates and the chip.,cryogenic_thermal,R027
+C015,Excess heat load on the mixing chamber,"Heat from wiring, radiation or dissipation exceeds the cooling power available at the mixing chamber.",cryogenic_thermal,R043
+C016,Frozen contaminants in the mixture circuit,Air or hydrogen from pump oil freezes in narrow capillaries and impedances; cold traps can be saturated.,cryogenic_thermal,R030;R032
+C017,Leaky joints and diffusive o-rings,Leaky connections or diffusive o-rings let air into the gas-handling system.,wiring_hardware,R031
+C018,Instrument noise of room-temperature electronics,The noise floor of arbitrary waveform generators or local oscillators reaches the qubit lines.,control_electronics,R037;R038
+C019,Temperature-dependent drift of controller outputs,Amplitude and phase of the controller outputs drift with the electronics' own temperature.,control_electronics,R039
+C020,Triboelectric effect in vibrating coaxial cable,Moving cable dielectric generates charge noise that couples into the signal.,wiring_hardware,R028

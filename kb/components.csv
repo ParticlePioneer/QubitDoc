@@ -1,0 +1,15 @@
+component_id,name,equipment,component_type,parent_id,description
+CP001,QPU chip,qpu_module,assembly,,Superconducting quantum processor chip (top-level QPU assembly).
+CP002,Transmon qubits,qpu_module,qubit,CP001,Transmon qubits on the chip; fixed-frequency or flux-tunable depending on design.
+CP003,Qubit couplings,qpu_module,coupler,CP001,"Intended and parasitic coupling paths between qubits (couplers, buses, direct capacitive coupling)."
+CP004,Readout resonators,qpu_module,resonator,CP001,Resonators used for dispersive readout of the qubits.
+CP005,Dilution refrigerator cryostat,dilution_fridge,assembly,,Dilution refrigerator housing the QPU (top-level fridge assembly).
+CP006,Pulse-tube cooler,dilution_fridge,cooling_unit,CP005,Pulse-tube cryocooler that pre-cools the dilution unit in a cryogen-free fridge.
+CP007,Mixing chamber stage,dilution_fridge,fridge_stage,CP005,"Coldest plate, where the QPU and its filtering are thermally anchored."
+CP008,Dilution unit and mixture circuit,dilution_fridge,assembly,CP005,"Condenser, impedances, capillaries and heat exchangers carrying the helium-3/helium-4 mixture."
+CP009,Cold traps and gas-handling system,dilution_fridge,assembly,CP005,"External gas handling, mixture storage and cold traps that remove contaminants from the circulating mixture."
+CP010,Infrared shielding and sample enclosure,dilution_fridge,assembly,CP005,"Radiation shields, absorbers and the sample enclosure protecting the chip from stray infrared light."
+CP011,Magnetic shielding,dilution_fridge,assembly,CP005,Magnetic shields limiting the field seen by the chip during cooldown and operation.
+CP012,"Cryogenic attenuators, filters and wiring",dilution_fridge,control_line,CP005,"Attenuators, filters and wiring on the drive, flux and readout lines inside the fridge, thermally anchored at the plates."
+CP013,Microwave control electronics,control_electronics,assembly,,"Room-temperature arbitrary waveform generators, local oscillators and microwave controllers."
+CP014,Control and readout cabling,control_electronics,control_line,CP013,Coaxial cabling carrying control and readout signals between the electronics and the cryostat.

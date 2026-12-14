@@ -1,0 +1,17 @@
+# Evidence-source reliabilities and imperfect-information parameters (Step 1).
+# ASSUMED VALUES, not measurements. Varied in the sensitivity analysis.
+version: 1
+sources:
+  manual: 0.90      # manuals and literature
+  sensor: 0.85      # calibration and fridge telemetry
+  history: 0.70     # maintenance records
+  expert: 0.70      # expert experience
+  operator: 0.50    # free-text operator observations
+
+# Stale-evidence discount: c <- c * exp(-alpha * age_hours).
+# 0.0289 = ln(2)/24, i.e. evidence loses half its weight after one 24 h
+# calibration cycle (assumption).
+stale_decay_alpha_per_hour: 0.0289
+
+# A fault is flagged "contested" when conflict degree min(P, N) exceeds this.
+conflict_threshold: 0.30

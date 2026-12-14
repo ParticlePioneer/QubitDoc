@@ -1,0 +1,66 @@
+# Stakeholder model (Step 1, revised).  TWO AXES covering all six stakeholders:
+#
+#   profiles = whose PRIORITIES are weighted when ranking actions
+#              (safety officer, lab manager, research user)
+#   roles    = who is EXECUTING / reading the result: limits which actions are
+#              feasible for that person and how detailed the explanation is
+#              (shift operator, calibration engineer, cryogenic technician)
+#
+# ALL WEIGHTS, GATES AND CAPABILITIES ARE EXPERT-ASSUMED PLACEHOLDERS, stress-
+# tested in the sensitivity analysis (Step 4); do not present them as measured.
+#
+# Utility used later (Step 3):
+#   U(a) = w_e*E(a) - w_c*C(a) - w_d*D(a) - w_p*P(a) + w_s*(1 - Risk(a))
+# subject to: Risk(a) <= max_risk, Prereq(a) satisfied, and
+#             category(a) in role.can_perform  (otherwise: "escalate", not hidden).
+# Weights in a profile must sum to 1. Risk/cost/downtime/production are in [0, 1].
+version: 2
+
+profiles:
+  safety_first:
+    stakeholder: Safety officer
+    label: Safety-first
+    description: Hazardous or high-risk actions are penalised and gated strictly.
+    weights: {effectiveness: 0.40, cost: 0.10, downtime: 0.10, production: 0.10, safety: 0.30}
+    max_risk: 0.30
+    max_downtime: null        # null = no ceiling
+
+  cost_first:
+    stakeholder: Lab manager
+    label: Cost-first
+    description: Cheapest effective action preferred.
+    weights: {effectiveness: 0.30, cost: 0.40, downtime: 0.15, production: 0.15, safety: 0.00}
+    max_risk: 0.60
+    max_downtime: null
+
+  availability_first:
+    stakeholder: Research user
+    label: Availability-first
+    description: Minimise QPU downtime and experiment disruption.
+    weights: {effectiveness: 0.30, cost: 0.10, downtime: 0.40, production: 0.20, safety: 0.00}
+    max_risk: 0.60
+    max_downtime: null
+
+# Action categories (each action in kb/actions.csv gets exactly one):
+#   routine          standard calibration routines, monitoring, logging, escalation
+#   qpu_tuning       frequency retune, qubit remapping, parameter adjustment
+#   fridge_service   cold-trap service, pulse-tube service, line checks
+#   warmup_shutdown  controlled warm-up / shutdown cycles
+roles:
+  shift_operator:
+    label: Shift operator
+    description: Primary UI user; first responder, limited to routine actions.
+    can_perform: [routine]
+    explanation_detail: plain
+
+  calibration_engineer:
+    label: Calibration engineer
+    description: Owns qubit performance; can tune the QPU.
+    can_perform: [routine, qpu_tuning]
+    explanation_detail: technical
+
+  cryo_technician:
+    label: Cryogenic technician
+    description: Owns the fridge; can service it and run warm-up cycles.
+    can_perform: [routine, fridge_service, warmup_shutdown]
+    explanation_detail: technical

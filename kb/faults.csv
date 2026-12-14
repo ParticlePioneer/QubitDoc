@@ -1,0 +1,17 @@
+fault_id,name,description,equipment,component_id,severity,harm_rate,ref_ids
+F001,TLS defect collision,A two-level-system defect near a qubit's operating frequency shortens that qubit's T1; the effect depends on frequency and changes over time.,qpu_module,CP002,medium,0.5,R001;R002
+F002,Calibration drift,Qubit and control parameters have drifted away from their calibrated values since the last calibration.,qpu_module,CP001,low,0.25,R013;R014
+F003,Radiation-induced quasiparticle burst,An ionizing particle impact produces a quasiparticle burst that degrades the energy coherence of all qubits on the chip at once.,qpu_module,CP001,high,0.75,R006;R007
+F004,Excess quasiparticles from stray infrared radiation,"Stray infrared light reaching the chip breaks Cooper pairs, raising the steady quasiparticle density and lowering T1 and resonator Q.",dilution_fridge,CP010,medium,0.5,R008;R009;R010
+F005,Excess thermal photons in readout resonator,Residual thermal photons in the readout resonator dephase the qubit.,qpu_module,CP004,medium,0.5,R012
+F006,Elevated flux noise on tunable qubits,Low-frequency (1/f) flux noise at the SQUID loop of flux-tunable qubits dephases them.,qpu_module,CP002,medium,0.5,R018;R019;R020
+F007,Trapped magnetic flux,Magnetic vortices trapped in the superconducting films during cooldown add microwave loss and shift flux offsets.,dilution_fridge,CP011,medium,0.5,R003;R021;R022
+F008,Qubit frequency collision,"Fabrication scatter places coupled qubits at frequencies that collide, impairing gates in fixed-frequency cross-resonance designs.",qpu_module,CP003,medium,0.5,R016
+F009,Residual ZZ and spectator crosstalk,Residual parasitic coupling to spectator qubits adds coherent error that is worse when gates run simultaneously.,qpu_module,CP003,medium,0.5,R025;R026
+F010,Measurement-induced state transitions,Readout drive above a photon-number threshold drives the qubit into non-computational states and degrades readout fidelity.,qpu_module,CP004,medium,0.5,R023;R024
+F011,Pulse-tube vibration errors,Mechanical vibration from the pulse-tube cooler excites qubits periodically and causes correlated errors across the chip.,dilution_fridge,CP006,medium,0.5,R027;R029
+F012,Elevated mixing-chamber temperature,Excess heat load or poor thermal anchoring raises the mixing-chamber temperature above its baseline.,dilution_fridge,CP007,high,0.75,R043;R010;R012
+F013,Dilution circuit impedance blockage,"Contaminants frozen in the narrow capillaries or condenser block the mixture path, reducing flow and cooling power.",dilution_fridge,CP008,high,0.75,R030;R031;R032;R033;R034
+F014,Air ingress into the mixture circuit,"Leaky connections or diffusive o-rings let air into the gas-handling circuit, which can build up as impedance and contaminate the mixture.",dilution_fridge,CP009,high,0.75,R031;R030
+F015,Control-electronics noise or output drift,Noise or drift of the room-temperature microwave controller output degrades qubit gates and dephases qubits.,control_electronics,CP013,medium,0.5,R037;R038;R039
+F016,Triboelectric cable noise from vibration,Vibration of coaxial cables generates electrical noise on control and readout lines through the triboelectric effect.,control_electronics,CP014,low,0.25,R028

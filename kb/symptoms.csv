@@ -1,0 +1,48 @@
+symptom_id,name,description,component_id,kind,metric,unit,direction,onset_value,full_value,ref_ids
+S001,T1 decrease on individual qubits,T1 of one or a few qubits is below that qubit's own baseline (z-score vs its calibration history).,CP002,metric_threshold,T1,sigma_from_baseline,decrease,-2,-5,R001
+S002,Chip-wide T1 degradation,T1 is degraded on most qubits at the same time.,CP001,categorical,,,present,,,R007
+S003,Transient chip-wide error burst,A short-lived episode of sharply higher errors or lower T1 across the chip (an error burst).,CP001,categorical,,,present,,,R007
+S004,T1 depends sharply on qubit frequency,T1-versus-frequency scan shows a localized dip at specific frequencies.,CP002,categorical,,,present,,,R001;R003
+S005,T1 of the same qubit fluctuates over time,Repeated T1 measurements on the same qubit vary beyond measurement scatter.,CP002,categorical,,,present,,,R001
+S006,T2* (Ramsey dephasing time) decrease,Ramsey T2* is below the qubit's own baseline.,CP002,metric_threshold,T2_star,sigma_from_baseline,decrease,-2,-5,R012
+S007,Echo coherence time much longer than Ramsey T2*,"Spin-echo decay is substantially longer than Ramsey decay, the signature of low-frequency noise.",CP002,categorical,,,present,,,R020
+S008,Qubit frequency differs from calibrated value,Measured qubit frequency deviates from the calibrated value (absolute z-score).,CP002,metric_threshold,qubit_frequency,sigma_from_baseline,shift,2,5,R013
+S009,Residual excited-state population increase,Qubit excited-state population at idle is above the qubit's own baseline.,CP002,metric_threshold,excited_state_population,sigma_from_baseline,increase,2,5,R011
+S010,Readout assignment error increase,Readout assignment error of a resonator-qubit pair is above its baseline.,CP004,metric_threshold,readout_error,sigma_from_baseline,increase,2,5,R042
+S011,Readout error or leakage grows with readout power,Readout fidelity worsens as readout drive amplitude or photon number is increased.,CP004,categorical,,,present,,,R023
+S012,Population found outside the computational states after readout,Readout leaves qubits in states above |1> (non-QND behaviour).,CP004,categorical,,,present,,,R023;R024
+S013,Two-qubit gate error increase,Two-qubit gate error is above the pair's own baseline.,CP003,metric_threshold,two_qubit_gate_error,sigma_from_baseline,increase,2,5,R042
+S014,Single-qubit gate error increase,Single-qubit gate error is above the qubit's own baseline.,CP002,metric_threshold,single_qubit_gate_error,sigma_from_baseline,increase,2,5,R042
+S015,Gate error higher when neighbouring qubits are driven simultaneously,Simultaneous benchmarking shows more error than isolated benchmarking.,CP003,categorical,,,present,,,R025
+S016,Calibration older than expected,Time since the last calibration exceeds the usual 24-hour cadence (full at two missed cycles).,CP001,metric_threshold,calibration_age,hours,increase,24,48,R042
+S017,Mixing-chamber temperature above baseline,Mixing-chamber plate temperature is above its own baseline.,CP007,metric_threshold,mxc_temperature,sigma_from_baseline,increase,2,5,R043
+S018,Mixture circulation flow-rate decrease,Circulation flow rate is below its baseline.,CP008,metric_threshold,circulation_flow,sigma_from_baseline,decrease,-2,-5,R030
+S019,Condensing-line pressure increase,Pressure in the condensing line is above its baseline.,CP008,metric_threshold,condenser_line_pressure,sigma_from_baseline,increase,2,5,R030;R031
+S020,Reduced cooling power at the mixing chamber,The fridge can no longer hold temperature under its normal heat load.,CP007,categorical,,,present,,,R030
+S021,Errors synchronized with the pulse-tube cycle,Qubit excitation or error rate is modulated in step with the pulse-tube cycle.,CP006,categorical,,,present,,,R027
+S022,Fridge-plate vibration above baseline,Accelerometer RMS on the fridge plate is above its baseline.,CP006,metric_threshold,accelerometer_rms,sigma_from_baseline,increase,2,5,R027
+S023,Mixture inventory decreasing over time,Gas-handling records show the stored mixture quantity falling.,CP009,categorical,,,present,,,R031
+S024,Controller output amplitude or phase drift,Measured amplitude or phase of a controller output deviates from its baseline.,CP013,metric_threshold,controller_output_drift,sigma_from_baseline,shift,2,5,R039
+S025,Control-line noise floor increase,Noise floor on a control or readout line is above its baseline.,CP014,metric_threshold,control_noise_floor,sigma_from_baseline,increase,2,5,R037
+S026,Flux offset or flux-to-frequency calibration shift,Flux offset of a tunable qubit deviates from its calibrated value (absolute z-score).,CP002,metric_threshold,flux_offset,sigma_from_baseline,shift,2,5,R003
+S027,Resonator internal quality factor decrease,Internal quality factor of a readout resonator is below its baseline.,CP004,metric_threshold,resonator_internal_Q,sigma_from_baseline,decrease,-2,-5,R008
+S028,Operator note: unusual noise or alarm from compressor or pulse tube,An operator reports unusual sound or an alarm from the compressor or pulse tube.,CP006,operator_note,,,present,,,
+S029,Operator note: cryostat recently warmed and re-cooled,The fridge went through a thermal cycle since the last calibration set.,CP005,operator_note,,,present,,,R003
+S030,Operator note: recent work that opened the cryostat or changed wiring or shielding,"Maintenance since the last good state opened the cryostat or modified wiring, shielding or joints.",CP005,operator_note,,,present,,,
+S031,Coupled qubits' frequencies fall inside a collision window,"A check of calibrated qubit frequencies finds a coupled pair inside a published collision window (about 17, 4 or 30 MHz for the cross-resonance designs of R016; use the windows that apply to your device).",CP003,categorical,,,present,,,R016
+S032,Two-qubit gate leaves population in |2>,Gate benchmarking shows population outside the computational states after a two-qubit gate.,CP003,categorical,,,present,,,R016;R025
+S033,Two-qubit gate takes longer than normal,Gate duration needed for the target rotation is above its baseline (weak ZX interaction).,CP003,metric_threshold,two_qubit_gate_duration,sigma_from_baseline,increase,2,5,R016
+S034,Echo dephasing time is about the same as Ramsey T2*,"Spin-echo decay does not improve on Ramsey decay, so the dephasing noise is not low-frequency.",CP002,categorical,,,present,,,R045
+S035,Echo-based pure dephasing rate above baseline,"Pure dephasing rate from the echo decay and T1 (Gamma_phi = Gamma_2,echo - Gamma_1/2) is above its baseline.",CP002,metric_threshold,echo_pure_dephasing_rate,sigma_from_baseline,increase,2,5,R046;R047
+S036,Line-noise spectrum shows a comb locked to the pulse tube,"A measured control or readout line shows kHz-range peaks, regularly spaced and synchronized with the pulse-tube cycle.",CP014,categorical,,,present,,,R028
+S037,Line noise drops when the pulse tube is briefly switched off,Noise on a measured signal line falls sharply during a short pulse-tube-off test.,CP014,categorical,,,present,,,R028
+S038,Rate of pressure rise in an isolated gas-handling section,Pressure rise per unit time in an evacuated and isolated gas-handling section is above its baseline.,CP009,metric_threshold,gas_handling_pressure_rise_rate,sigma_from_baseline,increase,2,5,R049;R050
+S039,Helium leak detector signals at a gas-handling joint,A helium leak detector responds when helium is applied to a joint of the gas-handling system.,CP009,categorical,,,present,,,R048
+S040,Residual-gas analysis shows air components,Residual-gas analysis of the gas-handling circuit shows nitrogen or oxygen.,CP009,categorical,,,present,,,R049;R050
+S041,Residual qubit excitation drops sharply when the pulse tube is briefly off,"In a short pulse-tube-off test (a few minutes, base temperature unaffected) the qubits' residual excitation falls to its thermal level.",CP006,categorical,,,present,,,R027
+S042,Qubit excitations or errors are correlated across qubits,Excitation or bit-flip events in different qubits occur together more often than chance.,CP001,categorical,,,present,,,R027;R007
+S043,Conditional (ZZ) frequency shift of a qubit with a neighbour excited,Ramsey-based ZZ spectroscopy shows a larger frequency shift between neighbour in |0> and |1> than the pair's baseline.,CP003,metric_threshold,zz_shift,sigma_from_baseline,increase,2,5,R026
+S044,T2* is shorter at flux-sensitive bias points than at the sweet spot,The same tunable qubit dephases faster away from its flux-insensitive operating point.,CP002,categorical,,,present,,,R041;R018
+S045,Charge-parity switching rate above baseline,"Rate of charge-parity (quasiparticle tunneling) switches, measured with a Ramsey-type sequence on an offset-charge-sensitive sensor qubit (needed for this check), is above its baseline.",CP002,metric_threshold,charge_parity_switching_rate,sigma_from_baseline,increase,2,5,R051;R052;R053;R054
+S046,Mixing-chamber temperature rises when microwave signals are applied,Plate temperature increases while control or readout signals are on and returns when they are off (active heat load).,CP007,categorical,,,present,,,R043
+S047,Magnetic field near the sample above baseline during cooldown,A magnetometer near the sample reads a field above its baseline while the films cool through their superconducting transition.,CP011,metric_threshold,cooldown_magnetic_field,sigma_from_baseline,increase,2,5,R021;R022

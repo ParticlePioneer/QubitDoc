@@ -1,0 +1,143 @@
+link_id,link_type,src_id,dst_id,weight,strength,ref_id,note
+L001,indicates,S004,F001,0.8,high,R001,T1 dips at specific frequencies are the direct TLS signature (T1 varies with frequency and time through TLS).
+L002,indicates,S001,F001,0.5,medium,R001,A single-qubit T1 drop is consistent with a TLS near that qubit but is not specific to it.
+L003,indicates,S005,F001,0.5,medium,R001,T1 fluctuating in time on one qubit matches TLS-driven fluctuations.
+L004,indicates,S002,F001,-0.5,medium,R007,"Chip-wide simultaneous T1 loss points to a common cause, against a single-qubit defect."
+L005,indicates,S029,F001,0.25,low,R003,"A recent thermal cycle reconfigures the TLS landscape, so new collisions are possible."
+L006,indicates,S008,F002,0.8,high,R013,Frequency off the calibrated value is the direct signature of parameter drift.
+L007,indicates,S016,F002,0.5,medium,R042,Calibration older than the 24 h cadence makes drift likely but does not prove it.
+L008,indicates,S013,F002,0.5,medium,R013,Gate error rises when control parameters drift from their optimum.
+L009,indicates,S014,F002,0.5,medium,R013,Single-qubit gate error rises when control parameters drift from their optimum.
+L010,indicates,S010,F002,0.25,low,R013,Stale readout calibration raises assignment error but many other faults do too.
+L011,indicates,S003,F002,-0.5,medium,R007,A short-lived burst argues against slow drift.
+L012,indicates,S002,F003,0.8,high,R007,Simultaneous severe energy-coherence loss on all qubits is the burst signature.
+L013,indicates,S003,F003,0.8,high,R007,The cited work describes chip-wide error bursts from radiation impacts.
+L014,indicates,S001,F003,0.25,low,R007,A T1 drop is part of a burst but also of many other faults.
+L015,indicates,S021,F003,-0.25,low,R027,Errors locked to the pulse-tube cycle argue against random radiation bursts.
+L016,indicates,S001,F004,0.5,medium,R008,Stray infrared light lowers qubit T1.
+L017,indicates,S002,F004,0.5,medium,R008,"Light leaks act on the whole sample, so T1 loss is typically chip-wide and steady."
+L018,indicates,S009,F004,0.5,medium,R010,Quasiparticles contribute to residual excited-state population.
+L019,indicates,S027,F004,0.5,medium,R008,Stray infrared light lowers resonator quality factor.
+L020,indicates,S030,F004,0.25,low,R008,"Light leaks enter through lid joints and connectors, which recent work may have disturbed."
+L021,indicates,S017,F004,0.25,low,R010,A warm mixing chamber suggests warm shields and more blackbody radiation.
+L022,indicates,S006,F005,0.5,medium,R012,Residual thermal photons in the readout resonator are a leading dephasing source.
+L023,indicates,S017,F005,0.25,low,R012,Warm attenuators (poor thermal anchoring) let more thermal noise reach the resonator.
+L024,indicates,S007,F006,0.8,high,R020,A Ramsey-versus-echo gap in a tunable transmon indicates low-frequency (1/f) flux noise.
+L025,indicates,S006,F006,0.5,medium,R019,1/f flux noise is the dominant decoherence source of tunable qubits.
+L026,indicates,S026,F007,0.5,medium,R003,Background flux offsets change when the trapped-flux configuration changes.
+L027,indicates,S027,F007,0.5,medium,R021,"Trapped vortices add microwave loss, lowering resonator Q."
+L028,indicates,S029,F007,0.5,medium,R003,Flux offsets were reconfigured after each thermal cycle.
+L029,indicates,S001,F007,0.25,low,R021,Vortex loss lowers T1 but so do many other faults.
+L030,indicates,S030,F007,0.25,low,R022,Shielding changes alter the field present during cooldown.
+L031,indicates,S013,F008,0.5,medium,R016,Collisions impair two-qubit gates in cross-resonance designs.
+L032,indicates,S015,F008,0.25,low,R025,Collisions add parasitic interactions that show up in simultaneous operation.
+L033,indicates,S015,F009,0.8,high,R025,Parallel gates performing worse than isolated gates is the crosstalk signature.
+L034,indicates,S013,F009,0.5,medium,R026,ZZ crosstalk is a dominant coherent error source for two-qubit gates.
+L035,indicates,S014,F009,0.25,low,R025,"Spectator interactions also degrade single-qubit gates, but less specifically."
+L036,indicates,S011,F010,0.8,high,R023,Readout fidelity degrading with readout power is the signature of state transitions.
+L037,indicates,S012,F010,0.8,high,R023,Population above |1> after readout is the direct consequence of state transitions.
+L038,indicates,S010,F010,0.5,medium,R024,Transitions degrade measurement fidelity.
+L039,indicates,S021,F011,0.8,high,R027,Error rate synchronized with the pulse-tube cycle is the vibration signature.
+L040,indicates,S022,F011,0.5,medium,R027,Plate accelerometer signal correlated with errors links vibration to the fault.
+L041,indicates,S002,F011,0.5,medium,R027,Vibration causes correlated errors across the chip.
+L042,indicates,S009,F011,0.5,medium,R027,Vibration shock excited the qubit with the pulse tube on.
+L043,indicates,S028,F011,0.25,low,R027,An operator-noticed noise or alarm hints at pulse-tube trouble.
+L044,indicates,S017,F012,0.8,high,R043,Mixing-chamber temperature above baseline is the direct symptom of excess heat load.
+L045,indicates,S009,F012,0.5,medium,R011,Excited-state population follows the fridge temperature.
+L046,indicates,S020,F012,0.25,low,R030,"Reduced cooling power also appears here, but points more to blockage."
+L047,indicates,S030,F012,0.25,low,R043,Wiring or shielding changes alter heat load and thermal anchoring.
+L048,indicates,S019,F013,0.8,high,R030,Condensing-line pressure rising together with falling flow is the blockage signature.
+L049,indicates,S018,F013,0.8,high,R030,Flow rate dropping with rising line pressure indicates a blockage.
+L050,indicates,S020,F013,0.8,high,R030,Loss of cooling power accompanies a blockage.
+L051,indicates,S017,F013,0.5,medium,R030,Temperature rises as cooling power falls.
+L052,indicates,S019,F014,0.5,medium,R031,Air leaks were listed as a cause of impedance build-up.
+L053,indicates,S023,F014,0.5,medium,R031,Mixture inventory loss accompanied impedance build-up in the cited fridge.
+L054,indicates,S018,F014,0.25,low,R031,Reduced flow may follow air-driven impedance build-up.
+L055,indicates,S030,F014,0.25,low,R031,Joints disturbed by recent work are candidate leak points.
+L056,indicates,S024,F015,0.8,high,R039,Measured controller amplitude or phase drift is the direct symptom.
+L057,indicates,S025,F015,0.5,medium,R037,A raised noise floor on control lines points to instrument noise.
+L058,indicates,S014,F015,0.5,medium,R039,Controller amplitude noise adds to single-qubit gate error.
+L059,indicates,S006,F015,0.25,low,R038,Electronics noise can dephase qubits but so can many other faults.
+L060,indicates,S025,F016,0.5,medium,R028,Triboelectric cable noise raises the noise floor of the affected line.
+L061,indicates,S021,F016,0.25,low,R028,Cable noise driven by pulse-tube vibration follows the pulse-tube cycle.
+L062,indicates,S022,F016,0.25,low,R028,Vibration above baseline is the driver of triboelectric noise.
+L063,causedBy,F001,C001,0.8,high,R002,TLS in amorphous oxide are the fundamental loss channel behind this fault.
+L064,causedBy,F001,C002,0.5,medium,R001,TLS drift over time and frequency explains why collisions come and go.
+L065,causedBy,F002,C003,0.8,high,R013,Parameters drift in time and need recalibration.
+L066,causedBy,F003,C004,0.5,medium,R007,Cosmic-ray muons and secondaries strike the chip.
+L067,causedBy,F003,C005,0.5,medium,R006,Environmental radioactivity also contributes to ionizing radiation.
+L068,causedBy,F004,C006,0.8,high,R008,Stray infrared light entering the sample mount is the named cause.
+L069,causedBy,F004,C007,0.5,medium,R010,Poor thermal anchoring warms shields and increases radiation.
+L070,causedBy,F005,C007,0.5,medium,R012,Poorly thermalized attenuators let thermal noise reach the resonator.
+L071,causedBy,F005,C008,0.25,low,R012,"Noise through the ports is suspected, not established, as the origin."
+L072,causedBy,F006,C009,0.5,medium,R020,TLS-like magnetic dipoles near the SQUID loop are the attributed source.
+L073,causedBy,F007,C010,0.8,high,R021,Cooling through the transition in a magnetic field traps the vortices.
+L074,causedBy,F008,C011,0.8,high,R016,Junction scatter sets the qubit frequencies off design.
+L075,causedBy,F009,C012,0.8,high,R026,Residual parasitic coupling creates persistent ZZ interactions.
+L076,causedBy,F010,C013,0.8,high,R023,The transitions occur once the photon number exceeds a threshold.
+L077,causedBy,F011,C014,0.8,high,R027,The pulse-tube vibration is the identified source.
+L078,causedBy,F012,C015,0.8,high,R043,Heat load beyond cooling power raises the plate temperature.
+L079,causedBy,F012,C007,0.5,medium,R012,Poor thermal anchoring raises the heat reaching the plate.
+L080,causedBy,F013,C016,0.8,high,R030,Air or hydrogen contamination blocks the capillary.
+L081,causedBy,F013,C017,0.5,medium,R031,Air leaks were listed as a cause of impedance build-up.
+L082,causedBy,F014,C017,0.8,high,R031,Leaky connections and diffusive o-rings were the cited leak points.
+L083,causedBy,F015,C018,0.5,medium,R037,Instrument noise floor affects dephasing and gate infidelity.
+L084,causedBy,F015,C019,0.5,medium,R039,Temperature-dependent output drift degrades qubit operations.
+L085,causedBy,F016,C020,0.8,high,R028,The triboelectric effect was found to be the dominant coupling mechanism.
+L086,propagatesTo,F013,F012,0.8,high,R030,"A blockage drops cooling power, which raises the plate temperature."
+L087,propagatesTo,F014,F013,0.5,medium,R031,Air leaks were listed as a cause of impedance build-up.
+L088,propagatesTo,F012,F005,0.5,medium,R012,Warmer attenuators let more thermal photons reach the readout resonator.
+L089,propagatesTo,F012,F004,0.25,low,R010,Warm shields emit more infrared radiation.
+L090,propagatesTo,F011,F016,0.5,medium,R028,Pulse-tube vibration drives triboelectric cable noise.
+L091,propagatesTo,F007,F006,0.5,medium,R040,Vortex motion induces flux fluctuations.
+L092,resolvedBy,F001,A003,0.5,medium,R001,"Moving the qubit off the defect frequency avoids the dip, but defects move over time."
+L093,resolvedBy,F001,A004,0.5,medium,R017,Avoiding the degraded qubit improved program success.
+L094,resolvedBy,F001,A013,0.5,medium,R003,A thermal cycle reshuffles the TLS landscape (new defects may appear).
+L095,resolvedBy,F002,A001,0.8,high,R013,Graph recalibration brings drifted parameters back in specification.
+L096,resolvedBy,F003,A012,0.25,low,R006,"Shielding lowers radiation flux and raises T1, a small effect for today's qubits."
+L097,resolvedBy,F004,A015,0.8,high,R008,Multistage infrared shielding removed the influence in the cited study.
+L098,resolvedBy,F004,A014,0.5,medium,R008,"Servicing can close light leaks, but the fix is less targeted."
+L099,resolvedBy,F005,A016,0.8,high,R012,A cold cavity attenuator raised coherence over multiple cooldowns.
+L100,resolvedBy,F006,A005,0.5,medium,R041,"Sweet spots reduce first-order flux-noise sensitivity, but sweet spots are sparse."
+L101,resolvedBy,F007,A017,0.5,medium,R021,"Better shielding limits the field, but the benefit is inferred from the mechanism."
+L102,resolvedBy,F007,A013,0.25,low,R003,"A thermal cycle reconfigures flux offsets randomly, so the benefit is uncertain."
+L103,resolvedBy,F008,A003,0.5,medium,R016,Retuning moves a tunable qubit away from the collision.
+L104,resolvedBy,F008,A004,0.5,medium,R017,Avoiding the colliding pair uses calibration-aware mapping.
+L105,resolvedBy,F009,A004,0.5,medium,R025,Avoiding crosstalk-prone pairs balances target and spectator error.
+L106,resolvedBy,F010,A002,0.8,high,R023,Lowering readout power below the photon-number threshold avoids the transitions.
+L107,resolvedBy,F011,A008,0.25,low,R027,"Switching the pulse tube off removes the errors only while it is off (a test, not a fix)."
+L108,resolvedBy,F011,A009,0.5,medium,R029,Improved isolation reduces vibration coupling; the effect is device-specific.
+L109,resolvedBy,F012,A014,0.5,medium,R043,Servicing wiring and anchoring reduces heat load.
+L110,resolvedBy,F012,A016,0.5,medium,R012,Better thermal anchoring lowers the heat reaching the plate.
+L111,resolvedBy,F013,A013,0.8,high,R034,Plugging often requires a complete warm-up to remove the contaminants; an impedance clean-up by a 20 K warm-up was also listed as a remedy (R031).
+L112,resolvedBy,F013,A010,0.5,medium,R031,A liquid-nitrogen trap swap was listed among the possible remedies.
+L113,resolvedBy,F014,A011,0.5,medium,R031,Leak checking and joint tightening were listed among the possible remedies.
+L114,resolvedBy,F015,A006,0.8,high,R039,Temperature stabilization steadied controller outputs.
+L115,resolvedBy,F015,A007,0.5,medium,R037,Lowering the noise floor reduces infidelity from instrument noise.
+L116,resolvedBy,F016,A014,0.8,high,R028,Flattening or jacketing the cables cut the noise by over an order of magnitude.
+L117,indicates,S031,F008,0.8,high,R016,Collisions are defined by the frequency relations of coupled qubits falling inside specific windows (Table I).
+L118,indicates,S032,F008,0.5,medium,R016,Several collision types excite a neighbouring qubit into the non-computational |2> state during a gate.
+L119,indicates,S032,F009,0.25,low,R025,"Spectator interactions can also cause leakage, so leakage is only a weak hint for crosstalk."
+L120,indicates,S033,F008,0.5,medium,R016,A weak ZX interaction from a collision-prone frequency ordering lengthens the gate time.
+L121,indicates,S034,F005,0.5,medium,R045,"Photon shot noise has a short correlation time, so an echo does not refocus it."
+L122,indicates,S034,F006,-0.5,medium,R045,"An echo that does not help means little low-frequency noise, which argues against 1/f flux noise."
+L123,indicates,S035,F005,0.5,medium,R046,"Echo-based pure dephasing isolates the fast noise attributed to photon shot noise, but it is only an upper bound (R047)."
+L124,indicates,S036,F016,0.8,high,R028,A comb of kHz peaks locked to the pulse-tube cycle on a signal line is the triboelectric signature.
+L125,indicates,S036,F011,0.25,low,R028,"Both faults share the pulse tube as the source, so line noise is only a weak hint of vibration at the qubits."
+L126,indicates,S037,F016,0.8,high,R028,Line noise fell by a factor of 8 when the pulse tube was switched off.
+L127,indicates,S037,F011,0.25,low,R028,The same off-test points at the pulse tube as the source but says nothing about the qubits.
+L128,indicates,S038,F014,0.5,medium,R049,"Rate-of-rise testing is a standard way to qualify leak tightness, but outgassing can mimic it (R050)."
+L129,indicates,S039,F014,0.8,high,R048,Helium applied outside enters the detector only if a leak lets it in.
+L130,indicates,S040,F014,0.8,high,R049,"Residual-gas analysis identifies air components, the direct sign of air ingress."
+L131,indicates,S040,F013,0.25,low,R030,Air in the circuit is one of the contaminants that freeze and block capillaries.
+L132,indicates,S041,F011,0.8,high,R027,Residual qubit excitation fell about tenfold (1.25% to 0.12%) in the brief pulse-tube-off test.
+L133,indicates,S042,F011,0.5,medium,R027,Excitations of different qubits were correlated with the pulse tube on and uncorrelated with it off.
+L134,indicates,S042,F003,0.5,medium,R007,"A radiation impact limits the coherence of all qubits at once, which also produces correlated errors."
+L135,indicates,S043,F009,0.8,high,R026,ZZ spectroscopy directly measures the residual ZZ interaction that degrades simultaneous gates.
+L136,indicates,S043,F008,0.25,low,R026,"The largest ZZ outliers lay near higher-level transitions, close to collision-like conditions."
+L137,indicates,S044,F006,0.8,high,R041,Dephasing that worsens away from the sweet spot is the signature of flux noise.
+L138,indicates,S045,F004,0.8,high,R054,High parity switching rates were attributed to poor infrared protection and fell with better shielding and filtering.
+L139,indicates,S045,F003,0.5,medium,R027,Ionizing-radiation impacts also create quasiparticles that cause charge-parity switching.
+L140,indicates,S046,F012,0.8,high,R043,Dissipation of applied microwave signals in attenuators and cables is a major active heat load on the mixing chamber.
+L141,indicates,S047,F007,0.8,high,R022,"Trapped flux arises when films cool in a nonzero background field, so excess field at cooldown is its direct precondition."
+L142,indicates,S047,F006,0.25,low,R040,"External field variations and vortex motion also induce flux fluctuations, but only indirectly."
